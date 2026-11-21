@@ -1,0 +1,1 @@
+PopShield is free and open source (MIT). It never records which sites you visit. · [Report a problem](https://github.com/madironman/popshield/issues/new/choose) · [Privacy](https://github.com/madironman/popshield/blob/main/PRIVACY.md)
