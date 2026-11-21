@@ -12,9 +12,9 @@ Meanwhile, switching that site to **Strict** usually stops it.
 
 Open the popup: the blocked item is listed there with an **Open** button — press it and the page opens normally. If it keeps happening on a site you trust, press **Report something blocked by mistake** so it can be fixed, and set that site to **Off** for now.
 
-## Chrome asked "Leave site?"
+## Your tab jumped back to where you were
 
-PopShield shows this when content embedded from another site inside the page tries to take over your whole tab right after you clicked inside it. Choose **Cancel** to stay where you were. If you really did want to leave, choose **Leave**.
+If something embedded in a page (content loaded from another site) tries to take over your whole tab right after you clicked inside it, PopShield sends the tab straight back to the page you were on. You may see the other site for a moment first. It's listed in the popup as a blocked redirect. If you actually wanted to go there, press **Open** next to it.
 
 ## The badge number seems high
 

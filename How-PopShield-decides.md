@@ -12,7 +12,7 @@ Browsers already try to stop popups that appear out of nowhere: a page may only 
 - **Popunders** — ad windows that hide behind the page you're on.
 - **Invisible layers** stretched over a page so that your first click lands on an ad.
 - **Tab-unders** — the page you wanted opens in a new tab while your current tab is turned into an ad.
-- **Redirect hijacks** — your tab is sent to another site right after you click, or by content embedded from another site inside the page.
+- **Redirect hijacks** — your tab is sent to another site right after you click, or taken over by content embedded from another site inside the page (PopShield sends it straight back).
 - **Swapped links** — a script changes where a link goes in the split second between your press and your click. PopShield closes the ad and opens the link you actually clicked.
 
 ## What still works
