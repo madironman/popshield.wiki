@@ -14,7 +14,7 @@ Open the popup: the blocked item is listed there with an **Open** button — pre
 
 ## Chrome asked "Leave site?"
 
-PopShield shows this when a video player embedded in the page tries to take over your whole tab right after you clicked inside it. Choose **Cancel** to stay where you were. If you really did want to leave, choose **Leave**.
+PopShield shows this when content embedded from another site inside the page tries to take over your whole tab right after you clicked inside it. Choose **Cancel** to stay where you were. If you really did want to leave, choose **Leave**.
 
 ## The badge number seems high
 

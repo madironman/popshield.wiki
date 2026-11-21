@@ -1,6 +1,6 @@
 # PopShield
 
-Some websites open a new tab full of ads the moment you click anything — a play button, a "continue" link, even an empty part of the page. Others quietly swap the page you're on for an ad while your back is turned. PopShield stops that, and lets everything you actually meant to click keep working.
+Some websites open a new tab full of ads the moment you click anything — a button, a "continue" link, even an empty part of the page. Others quietly swap the page you're on for an ad while your back is turned. PopShield stops that, and lets everything you actually meant to click keep working.
 
 It's free, open source, and built around one promise: **PopShield never records which sites you visit.** It keeps nothing but an anonymous count of what it blocked, on your own device, and the list of what was blocked on a page disappears when you close the tab.
 

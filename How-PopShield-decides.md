@@ -4,7 +4,7 @@ Most ad blockers work from long lists of known advertising addresses. PopShield 
 
 ## The idea in one paragraph
 
-Browsers already try to stop popups that appear out of nowhere: a page may only open a new tab right after you click. Ad scripts get around this by listening for *every* click on the page — so when you press play, they hijack that click for themselves. PopShield watches the same click from a place the page can't reach and checks who it was really meant for. A click on a share button that opens a share window is fine. The same click being grabbed by a script that listens to the whole page, by an invisible layer stretched over the page, or by something that fires a moment later on a timer, is not.
+Browsers already try to stop popups that appear out of nowhere: a page may only open a new tab right after you click. Ad scripts get around this by listening for *every* click on the page — so when you press a button, they hijack that click for themselves. PopShield watches the same click from a place the page can't reach and checks who it was really meant for. A click on a share button that opens a share window is fine. The same click being grabbed by a script that listens to the whole page, by an invisible layer stretched over the page, or by something that fires a moment later on a timer, is not.
 
 ## What gets stopped
 
@@ -12,7 +12,7 @@ Browsers already try to stop popups that appear out of nowhere: a page may only 
 - **Popunders** — ad windows that hide behind the page you're on.
 - **Invisible layers** stretched over a page so that your first click lands on an ad.
 - **Tab-unders** — the page you wanted opens in a new tab while your current tab is turned into an ad.
-- **Redirect hijacks** — your tab is sent to another site right after you click, or by a video player embedded in the page.
+- **Redirect hijacks** — your tab is sent to another site right after you click, or by content embedded from another site inside the page.
 - **Swapped links** — a script changes where a link goes in the split second between your press and your click. PopShield closes the ad and opens the link you actually clicked.
 
 ## What still works
